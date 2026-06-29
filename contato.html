@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Contatos - Encanadores</title>
+   <link rel="stylesheet" href="style/style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Luckiest+Guy&display=swap"
+      rel="stylesheet">
+</head>
+
+<body>
+   <header>
+      <nav class="main-nav">
+         <ul class="main-bar">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="aliens.html">ALIENS</a></li>
+            <li><a href="omnitrix.html">OMNITRIX</a></li>
+            <li><a href="contato.html">CONTATOS</a></li>
+         </ul>
+      </nav>
+   </header>
+
+   <main class="plumber-page">
+      <section class="plumber-recruitment">
+         <div class="badge-container">
+            <h2>ALISTAMENTO ENCANADORES</h2>
+            <p>AVISO: CANAL DE ALTA SEGURANÇA. APENAS INDIVÍDUOS QUALIFICADOS DEVEM PROSSEGUIR.</p>
+         </div>
+
+         <form class="plumber-form">
+            <div class="form-group">
+               <label for="name">CODINOME / NOME TERRESTRE:</label>
+               <input type="text" id="name" placeholder="Ex: Recruta Silva" required>
+            </div>
+
+            <div class="form-group">
+               <label for="species">ESPÉCIE DO RECRUTA:</label>
+               <select id="species">
+                  <option value="humano">Humano</option>
+                  <option value="tetramand">Tetramand (Quatro Braços)</option>
+                  <option value="pyronita">Pyronita (Chama)</option>
+                  <option value="galvan">Galvânico (Ultra T)</option>
+                  <option value="outro">Outra (Relatar abaixo)</option>
+               </select>
+            </div>
+
+            <div class="form-group">
+               <label for="message">RELATÓRIO DE MOTIVAÇÃO:</label>
+               <textarea id="message" rows="5"
+                  placeholder="Por que você deve se juntar aos Encanadores? Relate avistamentos suspeitos..."
+                  required></textarea>
+            </div>
+
+            <div class="form-group secret-field">
+               <label for="secret-code">CÓDIGO DE ACESSO NÍVEL 10 (EASTER EGG):</label>
+               <input type="text" id="secret-code" placeholder="Dica: Nome do criador do Omnitrix...">
+            </div>
+
+            <button type="submit" class="btn-plumber">ENVIAR PARA O VÔ MAX</button>
+         </form>
+      </section>
+   </main>
+
+   <footer>
+      <p>&copy; 2026 Fan Page Ben 10. Todos os direitos reservados.</p>
+   </footer>
+</body>
+
+</html>
